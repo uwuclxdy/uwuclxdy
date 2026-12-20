@@ -28,7 +28,7 @@
 
 
 <p align="center">
-  <img src="https://shields.uwuclxdy.dev/badge/Claude-D97757?logo=claude&logoColor=fff" height="30" alt="claude logo" align="texttop" /> > <img src="https://shields.uwuclxdy.dev/badge/GLM-262626?logo=z.ai&logoColor=fff" height="30" alt="glm logo" align="texttop" /> > <img src="https://shields.uwuclxdy.dev/badge/DeepSeek-4D6BFF?logo=deepseek&logoColor=fff" height="30" alt="deepseek logo" align="texttop" />&emsp;&emsp;<a href="https://uwuclxdy.dev/bench"><img src="https://shields.uwuclxdy.dev/badge/compare-2B2D3A?style=for-the-badge" height="30" alt="compare bench runs" align="texttop" /></a>
+  <img src="https://img.shields.io/badge/Gemini-4285F4?logo=googlegemini&amp;logoColor=fff" height="30" alt="Gemini" align="texttop" /> > <img src="https://img.shields.io/badge/ChatGPT-10A37F" height="30" alt="ChatGPT" align="texttop" /> > <img src="https://shields.uwuclxdy.dev/badge/GLM-262626?logo=z.ai&logoColor=fff" height="30" alt="glm logo" align="texttop" /> > <img src="https://shields.uwuclxdy.dev/badge/DeepSeek-4D6BFF?logo=deepseek&logoColor=fff" height="30" alt="deepseek logo" align="texttop" /> > <img src="https://shields.uwuclxdy.dev/badge/Claude-D97757?logo=claude&logoColor=fff" height="30" alt="claude logo" align="texttop" />&emsp;&emsp;<a href="https://uwuclxdy.dev/bench"><img src="https://shields.uwuclxdy.dev/badge/compare-2B2D3A?style=for-the-badge" height="30" alt="compare bench runs" align="texttop" /></a>
 </p>
 
 <!--
